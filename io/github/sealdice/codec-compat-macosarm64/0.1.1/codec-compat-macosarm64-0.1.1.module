@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../codec-compat/0.1.1/codec-compat-0.1.1.module",
+    "group": "io.github.sealdice",
+    "module": "codec-compat",
+    "version": "0.1.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "macosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.10"
+          }
+        },
+        {
+          "group": "org.ntqqrev",
+          "module": "acidify-codec",
+          "version": {
+            "requires": "0.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "codec-compat-macosArm64Main-0.1.1.klib",
+          "url": "codec-compat-macosarm64-0.1.1.klib",
+          "size": 11503,
+          "sha512": "7238f1817f1383894bd698a3001a1a78d9ce2d8d20d6b3d7882066654db568f76a8cd56dc336f865741e0c9553b0b8e4b1c11793153cce73f758d1041aa02516",
+          "sha256": "51baba9c1265b1a077009f381d7f7344d8c95c76346985c080cfc0c2d202f78f",
+          "sha1": "e674ed5c44c24c5a682a1e48a7135232604f6d11",
+          "md5": "549c6ef5670330a7e28019c63dea3a1a"
+        }
+      ]
+    },
+    {
+      "name": "macosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "codec-compat-macosarm64-0.1.1-sources.jar",
+          "url": "codec-compat-macosarm64-0.1.1-sources.jar",
+          "size": 1483,
+          "sha512": "090afbf01d6e4c29feb39d073782faeeda1caf12986a9ce9721e4a4578bae6dba74bd6479626805c7fa28bba411ec52a6743385fda4d11b3c5a4602eeaeb9c99",
+          "sha256": "c9cee30597b9a604f2b571f1125edeea2a69b984c2c5df12fe68a9d178eaa94c",
+          "sha1": "7abd5a2c281bee64754a9718f33471bfedc95229",
+          "md5": "e935884176884fc303c6a8ec5e6927f1"
+        }
+      ]
+    },
+    {
+      "name": "macosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.10"
+          }
+        },
+        {
+          "group": "org.ntqqrev",
+          "module": "acidify-codec",
+          "version": {
+            "requires": "0.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "codec-compat-macosarm64-0.1.1-metadata.jar",
+          "url": "codec-compat-macosarm64-0.1.1-metadata.jar",
+          "size": 261,
+          "sha512": "1487e5a20c9e4d74f298e07c42e96a61be11b7a768c3fbc199ee138cd68e1fc2267d1cfe3f11f288acc05df755315344d052cc5f6f751f126ab4fe1caa5125ea",
+          "sha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+          "sha1": "2ad14aed781c4a73ed4dbb421966d408a0a06686",
+          "md5": "f43436d6bec321290f6af228ad602604"
+        }
+      ]
+    }
+  ]
+}

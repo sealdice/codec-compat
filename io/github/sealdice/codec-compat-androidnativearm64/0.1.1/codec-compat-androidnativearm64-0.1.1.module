@@ -1,0 +1,81 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../codec-compat/0.1.1/codec-compat-0.1.1.module",
+    "group": "io.github.sealdice",
+    "module": "codec-compat",
+    "version": "0.1.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidNativeArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "android_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "codec-compat-androidNativeArm64Main-0.1.1.klib",
+          "url": "codec-compat-androidnativearm64-0.1.1.klib",
+          "size": 27112,
+          "sha512": "3a5811bc5a6d5864f3b2da4c2c86fa292e11f5eb7b78d3837d03f090e61276c70f19340e99309356836c825019a28c71cec3abfce34068e0b15bdbc7c34d6e5d",
+          "sha256": "05e7103d3d8aa3fc5fc2964b83cc52e685635be1a6e6ae4b8ecc5d0e76eebad5",
+          "sha1": "7c97f44e9a6094c45645023634f50f0783d5d032",
+          "md5": "acd245f6da7cdc462e0fdcb4376b5714"
+        },
+        {
+          "name": "codec-compat-androidNativeArm64Cinterop-audioMain-0.1.1.klib",
+          "url": "codec-compat-androidnativearm64-0.1.1-cinterop-audio.klib",
+          "size": 1529121,
+          "sha512": "6ff29e113ffd8bff61ab318e6d260f0bda894a7b8ea9d92a57b25385cdbf061c45f71c3d3e1a95bf430dc9bdde3b04f7eb3db0b90f5747de8f398f30d1e5cb1c",
+          "sha256": "2b5a28ff9442a15128191c502a4a110a0acd0c07a077b708a66890678962debe",
+          "sha1": "93f91df3a8b04700d887e21e13e37b46c34575b0",
+          "md5": "b2696a5798a8e5393744525370a87bc4"
+        }
+      ]
+    },
+    {
+      "name": "androidNativeArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "android_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "codec-compat-androidnativearm64-0.1.1-sources.jar",
+          "url": "codec-compat-androidnativearm64-0.1.1-sources.jar",
+          "size": 11574926,
+          "sha512": "da36aead24acbf49bb3e708c72a362b7a191e5e3a83313a6ece5dbd306a464a5804f0bdfae638c020244d77d9f027ef1f0980aa127a4258d83188a5ad87173b2",
+          "sha256": "f2f7c130fa57906263d405996b7a8a8a21706cf1ae85a578380c55ecc6c0d1f4",
+          "sha1": "9139248b988724caad8b184ee33cb39837d8da6f",
+          "md5": "7c987e8a9b58987924417ab9abc801be"
+        }
+      ]
+    }
+  ]
+}

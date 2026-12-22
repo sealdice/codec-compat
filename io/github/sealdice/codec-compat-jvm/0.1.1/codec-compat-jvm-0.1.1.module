@@ -1,0 +1,109 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../codec-compat/0.1.1/codec-compat-0.1.1.module",
+    "group": "io.github.sealdice",
+    "module": "codec-compat",
+    "version": "0.1.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "codec-compat-jvm-0.1.1.jar",
+          "url": "codec-compat-jvm-0.1.1.jar",
+          "size": 8048,
+          "sha512": "b1c6c93afef2ae3da079ce3b755401fa2f6dd650060180b4919f8bacedcc1690a6d84a47f9f5a24003a9eee975528b403c5b988594987cacc2d2feb53e436357",
+          "sha256": "45fe3da2d36b96cc709a5ab4306db45a555a2a585ccf7213d522a04d2dbd2998",
+          "sha1": "720b6075d5411304b6dec01d44cd0452fdcdb3c6",
+          "md5": "ff07408492aa9e1c10561f6dc6e114ce"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.10"
+          }
+        },
+        {
+          "group": "org.ntqqrev",
+          "module": "acidify-codec",
+          "version": {
+            "requires": "0.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "codec-compat-jvm-0.1.1.jar",
+          "url": "codec-compat-jvm-0.1.1.jar",
+          "size": 8048,
+          "sha512": "b1c6c93afef2ae3da079ce3b755401fa2f6dd650060180b4919f8bacedcc1690a6d84a47f9f5a24003a9eee975528b403c5b988594987cacc2d2feb53e436357",
+          "sha256": "45fe3da2d36b96cc709a5ab4306db45a555a2a585ccf7213d522a04d2dbd2998",
+          "sha1": "720b6075d5411304b6dec01d44cd0452fdcdb3c6",
+          "md5": "ff07408492aa9e1c10561f6dc6e114ce"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "codec-compat-jvm-0.1.1-sources.jar",
+          "url": "codec-compat-jvm-0.1.1-sources.jar",
+          "size": 1483,
+          "sha512": "99001f522796121973c3eb276acf99af95fbe55073884871efd3bc0467b8a0232d0d96c48c224e929d3fb2a2f6a47fe26ff0360a607d2f3e3c8a75ac9da7aa02",
+          "sha256": "b4a77c62731ab6582fe6aa5b53389100f03e17ae64f23c7e220fc59f14b43a25",
+          "sha1": "8bc95324466c0c327d922eac23e80d28c84af7bc",
+          "md5": "7bd70286891d9dc9fa75c9652f69c844"
+        }
+      ]
+    }
+  ]
+}

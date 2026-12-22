@@ -1,0 +1,305 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.sealdice",
+    "module": "codec-compat",
+    "version": "0.1.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "codec-compat-metadata-0.1.1.jar",
+          "url": "codec-compat-0.1.1.jar",
+          "size": 4481,
+          "sha512": "13fd1d4cdf1ed25a641887b774f1853685c5c32c56c28071e2d37badaff5600ce77192c56cfee02a11fe3dc39da5681884ac983480a4a11fa9e57f6c35536147",
+          "sha256": "a53b2f55faa2afee879791ce4030c5df5f7a10339ed5ed9d10d61b3430a1eedc",
+          "sha1": "3b387f4cdb044884d4b7f47ad2946ceea4309acd",
+          "md5": "eb33f3298859c45678f761ebee6756c4"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "codec-compat-kotlin-0.1.1-sources.jar",
+          "url": "codec-compat-0.1.1-sources.jar",
+          "size": 1483,
+          "sha512": "090afbf01d6e4c29feb39d073782faeeda1caf12986a9ce9721e4a4578bae6dba74bd6479626805c7fa28bba411ec52a6743385fda4d11b3c5a4602eeaeb9c99",
+          "sha256": "c9cee30597b9a604f2b571f1125edeea2a69b984c2c5df12fe68a9d178eaa94c",
+          "sha1": "7abd5a2c281bee64754a9718f33471bfedc95229",
+          "md5": "e935884176884fc303c6a8ec5e6927f1"
+        }
+      ]
+    },
+    {
+      "name": "androidNativeArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "android_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../codec-compat-androidnativearm64/0.1.1/codec-compat-androidnativearm64-0.1.1.module",
+        "group": "io.github.sealdice",
+        "module": "codec-compat-androidnativearm64",
+        "version": "0.1.1"
+      }
+    },
+    {
+      "name": "androidNativeArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "android_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../codec-compat-androidnativearm64/0.1.1/codec-compat-androidnativearm64-0.1.1.module",
+        "group": "io.github.sealdice",
+        "module": "codec-compat-androidnativearm64",
+        "version": "0.1.1"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../codec-compat-jvm/0.1.1/codec-compat-jvm-0.1.1.module",
+        "group": "io.github.sealdice",
+        "module": "codec-compat-jvm",
+        "version": "0.1.1"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../codec-compat-jvm/0.1.1/codec-compat-jvm-0.1.1.module",
+        "group": "io.github.sealdice",
+        "module": "codec-compat-jvm",
+        "version": "0.1.1"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../codec-compat-jvm/0.1.1/codec-compat-jvm-0.1.1.module",
+        "group": "io.github.sealdice",
+        "module": "codec-compat-jvm",
+        "version": "0.1.1"
+      }
+    },
+    {
+      "name": "linuxArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../codec-compat-linuxarm64/0.1.1/codec-compat-linuxarm64-0.1.1.module",
+        "group": "io.github.sealdice",
+        "module": "codec-compat-linuxarm64",
+        "version": "0.1.1"
+      }
+    },
+    {
+      "name": "linuxArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../codec-compat-linuxarm64/0.1.1/codec-compat-linuxarm64-0.1.1.module",
+        "group": "io.github.sealdice",
+        "module": "codec-compat-linuxarm64",
+        "version": "0.1.1"
+      }
+    },
+    {
+      "name": "linuxX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../codec-compat-linuxx64/0.1.1/codec-compat-linuxx64-0.1.1.module",
+        "group": "io.github.sealdice",
+        "module": "codec-compat-linuxx64",
+        "version": "0.1.1"
+      }
+    },
+    {
+      "name": "linuxX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../codec-compat-linuxx64/0.1.1/codec-compat-linuxx64-0.1.1.module",
+        "group": "io.github.sealdice",
+        "module": "codec-compat-linuxx64",
+        "version": "0.1.1"
+      }
+    },
+    {
+      "name": "macosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../codec-compat-macosarm64/0.1.1/codec-compat-macosarm64-0.1.1.module",
+        "group": "io.github.sealdice",
+        "module": "codec-compat-macosarm64",
+        "version": "0.1.1"
+      }
+    },
+    {
+      "name": "macosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../codec-compat-macosarm64/0.1.1/codec-compat-macosarm64-0.1.1.module",
+        "group": "io.github.sealdice",
+        "module": "codec-compat-macosarm64",
+        "version": "0.1.1"
+      }
+    },
+    {
+      "name": "macosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../codec-compat-macosarm64/0.1.1/codec-compat-macosarm64-0.1.1.module",
+        "group": "io.github.sealdice",
+        "module": "codec-compat-macosarm64",
+        "version": "0.1.1"
+      }
+    },
+    {
+      "name": "mingwX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "mingw_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../codec-compat-mingwx64/0.1.1/codec-compat-mingwx64-0.1.1.module",
+        "group": "io.github.sealdice",
+        "module": "codec-compat-mingwx64",
+        "version": "0.1.1"
+      }
+    },
+    {
+      "name": "mingwX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "mingw_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../codec-compat-mingwx64/0.1.1/codec-compat-mingwx64-0.1.1.module",
+        "group": "io.github.sealdice",
+        "module": "codec-compat-mingwx64",
+        "version": "0.1.1"
+      }
+    }
+  ]
+}

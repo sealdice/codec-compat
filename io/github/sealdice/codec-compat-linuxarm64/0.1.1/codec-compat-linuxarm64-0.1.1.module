@@ -1,0 +1,79 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../codec-compat/0.1.1/codec-compat-0.1.1.module",
+    "group": "io.github.sealdice",
+    "module": "codec-compat",
+    "version": "0.1.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "linuxArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.10"
+          }
+        },
+        {
+          "group": "org.ntqqrev",
+          "module": "acidify-codec",
+          "version": {
+            "requires": "0.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "codec-compat-linuxArm64Main-0.1.1.klib",
+          "url": "codec-compat-linuxarm64-0.1.1.klib",
+          "size": 11504,
+          "sha512": "4489fe653c70c5f1aa5d4b6e5a06054e2081132df36e2bfc0d3a7eda56a45bf39424bd7a49cd9b24b2f3be61e57ba4581fb0b6646c4f7389cb22a5cbb8151894",
+          "sha256": "983e178991637f6adec8ac0a43c56f30a85ca201630e47b4fedb064c70f17c41",
+          "sha1": "49e1a108fb014799089787449e58da6b24550cea",
+          "md5": "4fb36e148d6a45ba8e9d10d653d9e50d"
+        }
+      ]
+    },
+    {
+      "name": "linuxArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "linux_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "codec-compat-linuxarm64-0.1.1-sources.jar",
+          "url": "codec-compat-linuxarm64-0.1.1-sources.jar",
+          "size": 1483,
+          "sha512": "090afbf01d6e4c29feb39d073782faeeda1caf12986a9ce9721e4a4578bae6dba74bd6479626805c7fa28bba411ec52a6743385fda4d11b3c5a4602eeaeb9c99",
+          "sha256": "c9cee30597b9a604f2b571f1125edeea2a69b984c2c5df12fe68a9d178eaa94c",
+          "sha1": "7abd5a2c281bee64754a9718f33471bfedc95229",
+          "md5": "e935884176884fc303c6a8ec5e6927f1"
+        }
+      ]
+    }
+  ]
+}
