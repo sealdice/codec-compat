@@ -5,10 +5,7 @@ import kotlin.time.Duration
 actual fun getImageInfo(input: ByteArray): ImageInfo = commonImageInfoImpl(input)
     ?: throw IllegalArgumentException("Unsupported image format or corrupted data")
 
-// Keep the fork's fallback contract until acidify-codec ships an Android Native artifact.
 // Applications can still provide an external FFmpeg for video.
-actual fun audioToPcm(input: ByteArray): ByteArray = ByteArray(0)
-actual fun silkEncode(input: ByteArray): ByteArray = ByteArray(0)
 actual fun getVideoInfo(input: ByteArray): VideoInfo = VideoInfo(0, 0, Duration.ZERO)
 actual fun getVideoFirstFrameJpg(input: ByteArray): ByteArray = ByteArray(0)
 

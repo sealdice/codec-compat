@@ -1,0 +1,5 @@
+package = io.github.sealdice.codec.internal.audio
+headers = sealdice_audio.h
+headerFilter = sealdice_audio.h
+staticLibraries = libsealdice_audio.a
+linkerOpts = -lm

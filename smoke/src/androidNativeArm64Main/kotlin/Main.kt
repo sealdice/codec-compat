@@ -3,7 +3,9 @@ import kotlin.time.Duration
 import kotlin.time.Duration.Companion.seconds
 
 // Minimal headers with width 257 and height 24, including both TIFF byte orders.
-fun main() {
+fun main(args: Array<String>) {
+    if (args.isNotEmpty()) return convertAudio(args)
+    checkAudio()
     fun verify(format: ImageFormat, data: String) {
         check(getImageInfo(data.hexToByteArray()) == ImageInfo(format, 257, 24)) { "Failed to read $format" }
     }
@@ -20,11 +22,9 @@ fun main() {
     check(calculatePcmDuration(ByteArray(48000)) == 1.seconds)
     check(calculatePcmDuration(ByteArray(192000), channelCount = 2, sampleRate = 48000) == 1.seconds)
     check(calculatePcmDuration(ByteArray(100), sampleRate = 0) == Duration.ZERO)
-    // These operations are placeholders on Android Native in 0.1.0.
+    // The video fallback contract is unchanged.
     val sample = byteArrayOf(1, 2, 3)
-    check(audioToPcm(sample).isEmpty())
-    check(silkEncode(sample).isEmpty())
     check(getVideoInfo(sample) == VideoInfo(0, 0, Duration.ZERO))
     check(getVideoFirstFrameJpg(sample).isEmpty())
-    println("Image headers (6 formats), invalid inputs, PCM duration and Android media fallbacks OK")
+    println("Image headers (6 formats), invalid inputs, PCM duration and video fallbacks OK")
 }
